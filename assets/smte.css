@@ -149,3 +149,6 @@ footer.site .wrap{flex-wrap:nowrap}
 footer.site .small{margin-left:0;flex:1;max-width:none}
 footer.site img.cu{margin-left:auto;height:34px}
 @media(max-width:640px){footer.site .wrap{flex-wrap:wrap}footer.site .small{flex-basis:100%;order:3}}
+nav.top .navlogo{margin-left:14px;padding-left:18px;border-left:1px solid rgba(255,255,255,.18);display:flex;align-items:center}
+nav.top .navlogo img{height:22px;width:auto;display:block}
+@media(max-width:700px){nav.top .navlogo{margin-left:auto;border-left:none;padding-left:0}nav.top .navlogo img{height:18px}}
